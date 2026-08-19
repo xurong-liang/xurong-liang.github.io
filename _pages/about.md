@@ -25,7 +25,7 @@ Jason's broader research interests include **data mining**, **recommender system
 
 From Oct 2024 to May 2025, Jason worked as an **Applied Scientist Intern at Amazon**, where he conducted research on **LLM-based in-context learning for user cold-start recommendation** in a commercial video streaming platform. This work was published at **RecSys 2025**. During the internship, he also built AWS-based ML/data pipelines using services such as **EMR**, **SageMaker Studio**, **Bedrock**, and **S3** for large-scale user interaction data processing, distributed analysis, and downstream ML modeling. He worked with [Dr. Julien Monteil](https://scholar.google.com/citations?user=ZXFM_O8AAAAJ&hl=en), [Dr. Vu Nguyen](https://vu-nguyen.org/), [Dr. Vuong Le](https://vuongle2.github.io/), and [Dr. Paul Albert](https://scholar.google.com/citations?user=trUhFBEAAAAJ&hl=en).
 
-His thesis submission is expected in **September 2026**, followed by oral defense in **late 2026**. <span style="color: #b00020; font-weight: bold;">He will be available for full-time opportunities from **January 2027**.</span>
+<span style="color: #b00020; font-weight: bold;">He is available for full-time opportunities from October 2026.</span>
 
 When he is not immersed in research 📖 or in front of a computer 👨‍💻, he enjoys traveling 🏖️, fishing 🎣, and watching movies 🍿.
 
@@ -38,7 +38,7 @@ When he is not immersed in research 📖 or in front of a computer 👨‍💻, 
 
 # 📝 Publications
 
-* `Under Review` **Empowering Compact LLMs with Fusion of Layer-wise Exits for Recommendation**, **Xurong Liang**, Tong Chen, Quoc Viet Hung Nguyen, Jianxin Li, Xiangliang Zhang, Hongzhi Yin
+* `ICDM 2026` [Empowering Compact LLMs with Fusion of Layer-wise Exits for Recommendation](https://arxiv.org/abs/2608.17316), **Xurong Liang**, Tong Chen, Quoc Viet Hung Nguyen, Jianxin Li, Xiangliang Zhang, Hongzhi Yin [![](https://img.shields.io/github/stars/xurong-liang/FLEXRec?style=social&label=Code+Stars)](https://github.com/xurong-liang/FLEXRec)
 * `RecSys 2025` [In-context Learning for Addressing User Cold-start in Sequential Movie Recommenders](https://dl.acm.org/doi/full/10.1145/3705328.3748109), **Xurong Liang**, Vu Nguyen, Vuong Le, Paul Albert, Julien Monteil
 * `TOIS 2025` [Lightweight Embeddings with Graph Rewiring for Collaborative Filtering](https://arxiv.org/abs/2505.18999), **Xurong Liang**, Tong Chen, Wei Yuan, Hongzhi Yin
 * `SIGIR 2024` [Lightweight Embeddings for Graph Collaborative Filtering](https://arxiv.org/abs/2403.18479), **Xurong Liang**, Tong Chen, Lizhen Cui, Yang Wang, Meng Wang, Hongzhi Yin [![](https://img.shields.io/github/stars/xurong-liang/LEGCF?style=social&label=Code+Stars)](https://github.com/xurong-liang/LEGCF)
@@ -73,7 +73,7 @@ When he is not immersed in research 📖 or in front of a computer 👨‍💻, 
 
 * **2023 - Late 2026**, Doctor of Philosophy in Computer Science, University of Queensland, Brisbane, Australia.
     * Ph.D. project: *Toward Efficient Lightweight Recommender Systems*
-    * Thesis submission expected in September 2026; oral defense anticipated in late 2026.
+    * Thesis submission expected in September 2026; oral defense anticipated in late 2026; formal graduation expected in December 2026.
 * **2022**, Bachelor of Computer Science with Honors, University of Queensland, Brisbane, Australia.
     * Honors project: *PEP++: Improved Pruning-Based Embedding Dimension Optimization for Recommender Systems*
     * Awarded First-Class Honors with cumulative GPA 7.000/7.000.
