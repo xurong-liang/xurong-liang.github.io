@@ -32,7 +32,7 @@ When he is not immersed in research 📖 or in front of a computer 👨‍💻, 
 
 [View all publications]({{ '/publications/' | relative_url }}).
 
-## Further information
+## More about Me
 
 <span class="anchor" id="-research--industry-experience"></span>
 [Research and industry experience]({{ '/experience/' | relative_url }}).
