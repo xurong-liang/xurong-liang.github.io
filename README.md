@@ -1,72 +1,87 @@
+# Jason Xurong Liang's academic website
 
-<h1 align="center">
-AcadHomepage
-</h1>
+A Jekyll website using the existing locally bundled AcadHomepage theme. The 2027 content is prepared for publication **on or after January 4, 2027**. It describes the Research Officer appointment as current and the Ph.D. completion as expected in March 2027. Publishing remains a separate, manually approved step; the profile date does not automatically schedule deployment.
 
-<div align="center">
+## Content map
 
-[![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/forks/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/issues/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/license/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io/blob/main/LICENSE)  | [中文文档](./docs/README-zh.md) 
-</div>
+| Page | Source | Public URL |
+| --- | --- | --- |
+| About | `_pages/about.md` | `/` |
+| Research | `_pages/research.md` | `/research/` |
+| Publications | `_pages/publications.md` | `/publications/` |
+| Experience | `_pages/experience.md` | `/experience/` |
+| Teaching | `_pages/teaching.md` | `/teaching/` |
+| CV | `_pages/cv.md` | `/cv/` |
 
-<p align="center">A Modern and Responsive Academic Personal Homepage</p>
+Maintain longer descriptions in Markdown. The homepage is a concise overview, not a second copy of the detailed pages. There is no news section. Navigation is maintained in `_data/navigation.yml`.
 
-<p align="center">
-    <br>
-    <img src="docs/screenshot.png" width="100%"/>
-    <br>
-</p>
+## Profile and dates
 
-Some examples:
-- [Demo Page](https://rayeren.github.io/acad-homepage.github.io/)
-- [Personal Homepage of the author](https://rayeren.github.io/)
+Edit `_data/profile.yml` for the appointment, employment dates, expected Ph.D. completion, advisors, research interests, and academic CV path. `appointment_start` is a quoted ISO date; templates format it for display. `publication_ready_on` documents the earliest intended publication date and is not an automated publishing gate.
 
-## Key Features
-- **Automatically update google scholar citations**: using the google scholar crawler and github action, this REPO can update the author citations and publication citations automatically.
-- **Support Google analytics**: you can trace the traffics of your homepage by easy configuration.
-- **Responsive**: this homepage automatically adjust for different screen sizes and viewports.
-- **Beautiful and Simple Design**: this homepage is beautiful and simple, which is very suitable for academic personal homepage.
-- **SEO**: search Engine Optimization (SEO) helps search engines find the information you publish on your homepage easily, then rank it against similar websites.
+Keep the site description in `_config.yml` and the homepage description consistent with the profile. Social accounts, contact information, and the unchanged avatar remain in `_config.yml`. Use the lowercase `linkedin` key.
 
-## Quick Start
+Employment as a Ph.D. Researcher ends in December 2026, while degree completion remains expected in March 2027. Do not describe the degree as awarded or change the Research Officer title without confirmation. Teaching dates and historical experience are maintained in their respective Markdown pages.
 
-1. Fork this REPO and rename to `USERNAME.github.io`, where `USERNAME` is your github USERNAME.
-1. Configure the google scholar citation crawler:
-    1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
-    1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
-1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
-1. Modify the configuration of your homepage `_config.yml`:
-    1. `title`: the title of your homepage
-    1. `description`: the description of your homepage
-    1. `repository`: USER_NAME/REPO_NAME  
-    1. `google_analytics_id` (optional): google analytics ID
-    1. SEO Related keys (optional): get these keys from search engine consoles (e.g. Google, Bing and Baidu) and paste here.
-    1. `author`: the author information of this homepage, including some other websites, emails, city and univeristy.
-    1. More configuration details are described in the comments.
-1. Add your homepage content in `_pages/about.md`.
-    1. You can use html+markdown syntax just same as jekyll.
-    1. You can use a `<span>` tag with class `show_paper_citations` and attribute `data` to display the citations of your paper. Set the data to the google scholar paper ID. For
-        ```html
-        <span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span>
-        ``` 
-        > Q: How to get the google scholar paper ID?   
-        > A: Enter your google scholar homepage and click the paper name. Then you can see the paper ID from `citation_for_view=XXXX`, where `XXXX` is the required paper ID.
-1. Your page will be published at `https://USERNAME.github.io`.
+Use American English and "recommender systems" in authored prose. Preserve exact publication titles, official names, author order, approved summaries, and existing external URLs. Accessibility-aware research is a prospective direction; do not present it as a completed outcome.
 
-## Debug Locally
+## Publications
 
-1. Clone your REPO to local using `git clone`.
-1. Install Jekyll building environment, including `Ruby`, `RubyGems`, `GCC` and `Make` following [the installation guide](https://jekyllrb.com/docs/installation/#requirements).
-1. Run `bash run_server.sh` to start Jekyll livereload server.
-1. Open http://127.0.0.1:4000 in your browser.
-1. If you change the source code of the website, the livereload server will automatically refresh.
-1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
+All six research publications are maintained in `_data/publications.yml`. Each record contains:
 
-# Acknowledges
+- `id`: a unique, stable fragment ID. Research pages link to `/publications/#id`; avoid changing existing IDs.
+- `title`, `authors`, `venue`, `year`, and `paper_url`: bibliographic information, with authors listed in their original order.
+- `summary`: the approved contribution summary, kept verbatim.
+- `selected`: a Boolean controlling homepage inclusion.
+- `order`: a numeric display order, with smaller values first within each year and in the homepage selection.
+- Optional `track`, `doi`, `code_url`, `code_badge_url`, `image`, and `image_alt` fields, only when supported by available information.
 
-- AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
-- AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
-- AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+`_includes/publication-list.html` selects and groups records. `_includes/publication-item.html` renders every entry and highlights Xurong Liang. The complete list is grouped by year in reverse chronological order. The homepage selects FLEXRec, the RecSys 2025 paper, LERG, and LEGCF, in that order. Update data rather than copying publication text into Markdown.
+
+The existing CERP figure is available through an expandable research-figure element. Do not add placeholder figures. A future erratum should be verified and associated with its original publication rather than counted as a separate research contribution. No erratum has been added in this update.
+
+## CV downloads
+
+The PDF currently present is `Xurong_Liang_resume.pdf`. It is labeled **Academic CV** in the website, as identified by the owner. Its filename and public URL are preserved; no duplicate or renamed PDF is required. `_data/profile.yml` supplies the download path for the sidebar, homepage, and CV page.
+
+Only add an industry resume download when a separately identified PDF is supplied. When replacing a CV, confirm the correct document and preserve the established public download URL where practical. If its path changes, update the centralized value and provide a deliberate compatibility strategy for the old PDF URL; an HTML redirect served as a PDF is not a reliable replacement.
+
+## Local preview and validation
+
+Use the existing Ruby/Bundler environment and dependencies:
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+The existing `bash run_server.sh` command also starts the Hawkins live-reload server. Restart the server after editing `_config.yml`. For a production build on a POSIX shell:
+
+```sh
+JEKYLL_ENV=production bundle exec jekyll build
+```
+
+In PowerShell:
+
+```powershell
+$env:JEKYLL_ENV = 'production'
+bundle exec jekyll build
+```
+
+Ruby and Bundler were unavailable in the implementation environment, so the Jekyll build and browser layout checks still need to run in an environment with those tools. Do not upgrade project dependencies solely to work around a missing local installation. The existing lockfile lists macOS and Linux platforms.
+
+Before publication, check all six routes, four selected publications, all six approved summaries, mobile navigation, sidebar links, the CERP figure, and the academic CV download. Check nested-page styles/scripts and page-specific SEO metadata. Internal links should stay in the same tab; external HTTP links retain new-tab behavior through `assets/js/site.js`.
+
+The homepage retains `/about/` and `/about.html` redirects and useful legacy section fragments. Keep these aliases, the Google verification file, and existing publication URLs intact. Local assets use Jekyll URL filters. Manifest icons resolve relative to the manifest's own directory. Set `url` and `baseurl` in `_config.yml` if hosting changes.
+
+## Deployment and optional integrations
+
+Retain the existing GitHub Pages publishing configuration. There is no separate website deployment workflow in this checkout; confirm the repository's Pages settings before publishing. Do not commit, push, or deploy without the owner's approval.
+
+The existing `.github/workflows/google_scholar_crawler.yaml` workflow runs on `page_build` and daily at 08:00 UTC. It uses the `GOOGLE_SCHOLAR_ID` secret and writes generated JSON to the `google-scholar-stats` branch. The workflow and its dependencies are unchanged. Citation loading is optional: the site fetches statistics only when citation display elements exist and tolerates unavailable records or requests.
+
+Cloudflare analytics and the visitor map are retained. Google Analytics initializes only when an ID is configured. These external services, publication badges, and MathJax may require network access; core page content is generated by Jekyll.
+
+## Attribution
+
+Adapted from [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io), influenced by [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) and [AcademicPages](https://github.com/academicpages/academicpages.github.io). Existing theme assets and licenses are retained, including Font Awesome under the SIL OFL 1.1 and MIT licenses. The original [Chinese template documentation](docs/README-zh.md) remains available as an upstream reference.

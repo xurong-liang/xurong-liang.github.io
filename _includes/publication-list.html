@@ -1,0 +1,21 @@
+{% assign publications = site.data.publications | sort: 'order' %}
+{% if include.selected %}
+{% assign publications = publications | where: 'selected', true %}
+{% endif %}
+{% if include.grouped %}
+{% assign publication_years = publications | group_by: 'year' | sort: 'name' | reverse %}
+{% for year in publication_years %}
+<h2>{{ year.name }}</h2>
+<ul class="publication-list">
+{% for publication in year.items %}
+{% include publication-item.html publication=publication %}
+{% endfor %}
+</ul>
+{% endfor %}
+{% else %}
+<ul class="publication-list">
+{% for publication in publications %}
+{% include publication-item.html publication=publication %}
+{% endfor %}
+</ul>
+{% endif %}

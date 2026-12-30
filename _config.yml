@@ -7,7 +7,9 @@
 
 # Site Settings
 title                    : "Jason Liang"
-description              : "Full-time Ph.D. student, casual research assistant & teaching assistant in data science."
+description              : "Research Officer at the University of Queensland. Efficient recommender systems, large language models, and adaptive inference."
+url                      : "https://xurong-liang.github.io"
+baseurl                  : ""
 repository               : "xurong-liang/xurong-liang.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -43,7 +45,7 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  LinkedIn         : "xurong-liang" # e.g., "linkedin username"
+  linkedin         : "xurong-liang" # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : "https://orcid.org/0000-0002-3458-3887" # e.g., "https://orcid.org/xxxx"
   pinterest        :
@@ -136,7 +138,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Australia/Brisbane # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
@@ -152,6 +154,7 @@ whitelist:
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
+  - jekyll-redirect-from
   - jemoji
 
 

@@ -1,0 +1,98 @@
+- id: flexrec
+  title: Empowering Compact LLMs with Fusion of Layer-wise Exits for Recommendation
+  authors:
+  - Xurong Liang
+  - Tong Chen
+  - Quoc Viet Hung Nguyen
+  - Jianxin Li
+  - Xiangliang Zhang
+  - Hongzhi Yin
+  venue: ICDM
+  year: 2026
+  paper_url: https://arxiv.org/abs/2608.17316
+  summary: Enhances the modeling capabilities of compact LLM-based recommender systems by adaptively selecting and fusing predictions from multiple transformer layers, improving recommendation accuracy while retaining efficient full-corpus ranking.
+  selected: true
+  order: 1
+  code_url: https://github.com/xurong-liang/FLEXRec
+  code_badge_url: https://img.shields.io/github/stars/xurong-liang/FLEXRec?style=social&label=Code+Stars
+- id: cold-start-recsys
+  title: In-context Learning for Addressing User Cold-start in Sequential Movie Recommenders
+  authors:
+  - Xurong Liang
+  - Vu Nguyen
+  - Vuong Le
+  - Paul Albert
+  - Julien Monteil
+  venue: RecSys
+  year: 2025
+  paper_url: https://dl.acm.org/doi/full/10.1145/3705328.3748109
+  summary: Leverages LLM-based in-context learning to generate imaginary video items from user metadata, augmenting sparse or nonexistent interaction histories to improve cold-start recommendation in sequential recommender systems.
+  selected: true
+  order: 2
+  doi: 10.1145/3705328.3748109
+  track: Industry Track
+- id: lerg
+  title: Lightweight Embeddings with Graph Rewiring for Collaborative Filtering
+  authors:
+  - Xurong Liang
+  - Tong Chen
+  - Wei Yuan
+  - Hongzhi Yin
+  venue: TOIS
+  year: 2025
+  paper_url: https://arxiv.org/abs/2505.18999
+  summary: Combines quantized compositional embeddings with graph rewiring through selective node pruning to reduce embedding storage and graph propagation costs, enabling efficient graph-based collaborative filtering on resource-constrained devices.
+  selected: true
+  order: 3
+- id: legcf
+  title: Lightweight Embeddings for Graph Collaborative Filtering
+  authors:
+  - Xurong Liang
+  - Tong Chen
+  - Lizhen Cui
+  - Yang Wang
+  - Meng Wang
+  - Hongzhi Yin
+  venue: SIGIR
+  year: 2024
+  paper_url: https://arxiv.org/abs/2403.18479
+  summary: Introduces a parameter-efficient embedding framework that jointly learns shared meta-embeddings and graph-aware compositional assignments, preserving semantic relationships between users and items while reducing embedding storage costs.
+  selected: true
+  order: 4
+  code_url: https://github.com/xurong-liang/LEGCF
+  code_badge_url: https://img.shields.io/github/stars/xurong-liang/LEGCF?style=social&label=Code+Stars
+- id: getfair
+  title: Hate Speech Detection with Generalizable Target-aware Fairness
+  authors:
+  - Tong Chen
+  - Danny Wang
+  - Xurong Liang
+  - Marten Risius
+  - Gianluca Demartini
+  - Hongzhi Yin
+  venue: KDD
+  year: 2024
+  paper_url: https://arxiv.org/abs/2406.00046
+  summary: Introduces a hypernetwork-based adversarial filtering framework that mitigates target-related biases in hate speech detection and improves fairness generalization across both previously seen and unseen target groups.
+  selected: false
+  order: 5
+  code_url: https://github.com/xurong-liang/getfair
+  code_badge_url: https://img.shields.io/github/stars/xurong-liang/getfair?style=social&label=Code+Stars
+- id: cerp
+  title: Learning Compact Compositional Embeddings via Regularized Pruning for Recommendation
+  authors:
+  - Xurong Liang
+  - Tong Chen
+  - Quoc Viet Hung Nguyen
+  - Jianxin Li
+  - Hongzhi Yin
+  venue: ICDM
+  year: 2023
+  paper_url: https://arxiv.org/abs/2309.03518
+  summary: Combines compositional embeddings with regularized pruning to encourage complementary information across shared embedding tables, enabling memory-efficient user and item representations for both traditional and graph-based recommender systems.
+  selected: false
+  order: 6
+  code_url: https://github.com/xurong-liang/CERP
+  code_badge_url: https://img.shields.io/github/stars/xurong-liang/CERP?style=social&label=Code+Stars
+  image: /images/CERP.png
+  image_alt: CERP combines two sparse compositional vectors to form a user embedding

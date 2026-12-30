@@ -1,0 +1,20 @@
+publication_ready_on: '2027-01-04'
+position: Research Officer
+institution: University of Queensland
+appointment_start: '2027-01-04'
+employment_dates: January 2027 to present
+phd_researcher_dates: January 2023 to December 2026
+phd_start_year: 2023
+phd_expected_completion: March 2027
+academic_cv: /Xurong_Liang_resume.pdf
+advisors:
+- name: Assoc. Prof. Rocky Tong Chen
+  url: https://eecs.uq.edu.au/profile/1253/rocky-chen
+- name: Prof. Hongzhi Yin
+  url: https://sites.google.com/view/hongzhi-yin/home
+research_interests:
+- Recommender systems and personalization
+- Large language models and their applications
+- Efficient and scalable machine learning
+- Adaptive inference and dynamic model computation
+- Graph neural networks and representation learning

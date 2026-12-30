@@ -125,3 +125,37 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Shared publication lists retain the existing type scale and colors. */
+.publication-list {
+    padding-left: 1.25em;
+}
+
+.publication-item {
+    margin-bottom: 1.5em;
+    scroll-margin-top: 5rem;
+    overflow-wrap: break-word;
+
+    p { margin-bottom: .4em; }
+}
+
+.publication-links {
+    a { display: inline-block; margin-right: 1em; }
+    img { vertical-align: middle; max-width: 100%; }
+}
+
+.publication-figure {
+    summary { cursor: pointer; color: $link-color; }
+    img { display: block; max-width: 100%; height: auto; margin-top: .5em; }
+}
+
+.site-credit {
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 1px solid $border-color;
+    font-size: .85em;
+}
+
+.greedy-nav a[aria-current="page"] { font-weight: bold; color: $link-color; }
+.greedy-nav button:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.page__content h2 { scroll-margin-top: 5rem; }
