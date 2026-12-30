@@ -34,11 +34,11 @@ All six research publications are maintained in `_data/publications.yml`. Each r
 - `summary`: the approved contribution summary, kept verbatim.
 - `selected`: a Boolean controlling homepage inclusion.
 - `order`: a numeric display order, with smaller values first within each year and in the homepage selection.
-- Optional `track`, `doi`, `code_url`, `code_badge_url`, `image`, and `image_alt` fields, only when supported by available information.
+- Optional `track`, `code_url`, `code_badge_url`, `image`, and `image_alt` fields, only when supported by available information.
 
 `_includes/publication-list.html` selects and groups records. `_includes/publication-item.html` renders every entry and highlights Xurong Liang. The complete list is grouped by year in reverse chronological order. The homepage selects FLEXRec, the RecSys 2025 paper, LERG, and LEGCF, in that order. Update data rather than copying publication text into Markdown.
 
-The existing CERP figure and DOI metadata are retained in the repository but are not displayed as a figure or a separate DOI link. Paper titles link directly to the papers. Do not add placeholder figures. A future erratum should be verified and associated with its original publication rather than counted as a separate research contribution. No erratum has been added in this update.
+The existing CERP figure is retained in the repository but is not displayed. The redundant standalone DOI field and DOI link have been removed. Paper titles link directly to the papers. Do not add placeholder figures. A future erratum should be verified and associated with its original publication rather than counted as a separate research contribution. No erratum has been added in this update.
 
 ## CV downloads
 

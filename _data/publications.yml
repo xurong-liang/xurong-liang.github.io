@@ -29,7 +29,6 @@
   summary: Leverages LLM-based in-context learning to generate imaginary video items from user metadata, augmenting sparse or nonexistent interaction histories to improve cold-start recommendation in sequential recommender systems.
   selected: true
   order: 2
-  doi: 10.1145/3705328.3748109
   track: Industry Track
 - id: lerg
   title: Lightweight Embeddings with Graph Rewiring for Collaborative Filtering
